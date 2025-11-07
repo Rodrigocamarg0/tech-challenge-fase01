@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "tech-challenge-fase01"
+version = "0.1.0"
+description = "Tech Challenge Phase 01"
+authors = ["Rodrigo"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+beautifulsoup4 = "4.12.3"
+requests = "2.32.3"
+fastapi = "0.115.2"
+uvicorn = {version = "0.30.6", extras = ["standard"]}
+pydantic-settings = "2.6.0"
+python-jose = {version = "3.3.0", extras = ["cryptography"]}
+pandas = "2.2.3"
+streamlit = "1.39.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.2.0"
+httpx = "0.27.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+[tool.pytest.ini_options]
+filterwarnings = [
+    'ignore:.*asyncio.iscoroutinefunction.*:DeprecationWarning',
+    'ignore:.*allow_redirects.*:DeprecationWarning',
+    'ignore:.*datetime.datetime.utcnow.*:DeprecationWarning'
+]

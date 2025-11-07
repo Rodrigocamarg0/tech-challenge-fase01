@@ -1,0 +1,4 @@
+title,price_gbp,rating,availability,category,detail_page,image_url
+Alpha,10.0,5,In stock (10 available),Travel,https://example.com/alpha,https://example.com/img/alpha.jpg
+Beta,20.0,4,In stock (5 available),Mystery,https://example.com/beta,https://example.com/img/beta.jpg
+Gamma,15.5,3,Out of stock,Travel,https://example.com/gamma,https://example.com/img/gamma.jpg
